@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>GoClick Space</title>
+
+    <meta name="description" content="GoClick Space">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            transition: 0.3s;
+        }
+
+        .dark {
+            background: #0f0f1a;
+            color: #ffffff;
+        }
+
+        .light {
+            background: #f4f4f4;
+            color: #111;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 36px;
+        }
+
+        .toggle {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            background: #888;
+            color: white;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            max-width: 900px;
+            margin: 40px auto;
+        }
+
+        .card {
+            width: 170px;
+            margin: 12px;
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .dark .card {
+            background: #1c1c2e;
+        }
+
+        .light .card {
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .youtube { background: #ff0000; }
+        .google { background: #4285f4; }
+        .vk { background: #0077ff; }
+        .instagram { background: #e1306c; }
+        .telegram { background: #229ED9; }
+        .tiktok { background: #000000; }
+        .twitter { background: #1da1f2; }
+        .facebook { background: #1877f2; }
+        .github { background: #333333; }
+        .wikipedia { background: #666666; }
+    </style>
+</head>
+
+<body class="dark">
+
+<button class="toggle" onclick="toggleTheme()">Theme</button>
+
+<h1>GoClick Space</h1>
+
+<div class="container">
+
+    <div class="card"><button class="button youtube" onclick="openSite('https://www.youtube.com')">YouTube</button></div>
+
+    <div class="card"><button class="button google" onclick="openSite('https://www.google.com')">Google</button></div>
+
+    <div class="card"><button class="button vk" onclick="openSite('https://vk.com')">VK</button></div>
+
+    <div class="card"><button class="button instagram" onclick="openSite('https://www.instagram.com')">Instagram</button></div>
+
+    <div class="card"><button class="button telegram" onclick="openSite('https://web.telegram.org')">Telegram</button></div>
+
+    <div class="card"><button class="button tiktok" onclick="openSite('https://www.tiktok.com')">TikTok</button></div>
+
+    <div class="card"><button class="button twitter" onclick="openSite('https://twitter.com')">Twitter</button></div>
+
+    <div class="card"><button class="button facebook" onclick="openSite('https://facebook.com')">Facebook</button></div>
+
+    <div class="card"><button class="button github" onclick="openSite('https://github.com')">GitHub</button></div>
+
+    <div class="card"><button class="button wikipedia" onclick="openSite('https://wikipedia.org')">Wikipedia</button></div>
+
+</div>
+
+<script>
+    function openSite(url) {
+        window.open(url, '_blank');
+    }
+
+    function toggleTheme() {
+        document.body.classList.toggle('light');
+        document.body.classList.toggle('dark');
+    }
+</script>
+
+</body>
+</html>
